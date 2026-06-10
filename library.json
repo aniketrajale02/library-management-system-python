@@ -1,0 +1,54 @@
+{
+    "books": [
+        {
+            "id": "B-O9MZP",
+            "title": "The Hobbit",
+            "author": "J. R. R. Tolkien",
+            "total_copies": 25,
+            "available_copies": 25,
+            "added_on": "2026-06-10 18:37:12"
+        },
+        {
+            "id": "B-4E415",
+            "title": "Rich Dad Poor Dad",
+            "author": "Robert Kiyosaki",
+            "total_copies": 30,
+            "available_copies": 30,
+            "added_on": "2026-06-10 18:38:32"
+        },
+        {
+            "id": "B-GANYH",
+            "title": "Harry Potter",
+            "author": "J. K. Rowling",
+            "total_copies": 40,
+            "available_copies": 39,
+            "added_on": "2026-06-10 18:45:14"
+        }
+    ],
+    "members": [
+        {
+            "id": "M-NWUBY",
+            "name": "Tejas Rathod",
+            "email": "tejasrathod@gmail.com",
+            "borowed": []
+        },
+        {
+            "id": "M-KQMXA",
+            "name": "Manoj Patil",
+            "email": "manojpatil03@gmail.com",
+            "borowed": []
+        },
+        {
+            "id": "M-4A5LI",
+            "name": "Aniket Rajale",
+            "email": "aniketrajale@gmail.com",
+            "borowed": [
+                {
+                    "book_id": "B-GANYH",
+                    "title": "Harry Potter",
+                    "borrow_on": "2026-06-10 19:05:02"
+                }
+            ]
+        }
+    ]
+}
